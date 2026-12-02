@@ -128,7 +128,7 @@
         "run-sequence": "^2.2.1",
         "sass": "^1.108.2",
         "tailwindcss": "^4.3.5",
-        "terser": "^5.51.2",
+        "terser": "^5.51.3",
         "tsx": "^4.23.15",
         "typescript": "^7.0.2",
         "vinyl-buffer": "^1.0.1",
@@ -148,7 +148,8 @@
         "jest-mock": "^30",
         "js-yaml": "^4.2.0",
         "glob": "^14.0.6",
-        "uuid": "^11.1.1"
+        "uuid": "^11.1.1",
+        "ws": "^8.23.0"
     },
     "npm-run-all2": {
         "nodeRun": true
@@ -160,7 +161,7 @@
     },
     "private": true,
     "name": "boilerplate",
-    "version": "1.8.5",
+    "version": "1.8.6",
     "description": "",
     "main": "$npm_package_config_build_folder/bundle.js",
     "author": "David <david@vielhuber.de> (https://vielhuber.de)",

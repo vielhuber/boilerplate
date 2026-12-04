@@ -10,7 +10,7 @@ export default {
             ? [
                   tailwindcss,
                   autoprefixer,
-                  cssnano({ preset: 'default' }),
+                  cssnano(),
                   postcssUrl({ url: 'inline', basePath: ['../../_assets/'] })
               ]
             : [tailwindcss]

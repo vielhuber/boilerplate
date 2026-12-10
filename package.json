@@ -136,6 +136,7 @@
         "vite": "^8.3.8"
     },
     "overrides": {
+        "css-what@<8.1.0": "^8.1.0",
         "browser-sync": {
             "immutable": "^4.3.9",
             "browser-sync-ui": {
@@ -161,7 +162,7 @@
     },
     "private": true,
     "name": "boilerplate",
-    "version": "1.8.8",
+    "version": "1.8.9",
     "description": "",
     "main": "$npm_package_config_build_folder/bundle.js",
     "author": "David <david@vielhuber.de> (https://vielhuber.de)",

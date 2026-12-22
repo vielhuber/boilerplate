@@ -14,8 +14,6 @@ __image_snapshots__
 *.css.map
 *.js.map
 *.tmp-browserify*
-/composer.lock
 /patches.lock.json
 desktop.ini
 .DS_Store
-/package-lock.json
